@@ -3,7 +3,7 @@
 <img src="./assets/banner.svg" width="100%" alt="Maulana Muhammad — Software Engineer" />
 
 <a href="https://maoelana.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=A7E000&center=true&vCenter=true&width=720&lines=I+build+web+apps%2C+work+with+AI%2C+and+automate+boring+stuff.;LLMs+%E2%80%A2+RAG+%E2%80%A2+Fine-tuning+%E2%80%A2+MLOps;Next.js+%E2%80%A2+Node.js+%E2%80%A2+Python+%E2%80%A2+Kotlin;4%2C000%2B+code+reviews+at+Dicoding;Currently%3A+back+to+native+Android+%F0%9F%93%B1" alt="Typing intro" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=A7E000&center=true&vCenter=true&width=720&lines=I+build+web+apps%2C+work+with+AI%2C+and+automate+boring+stuff.;LLMs+%E2%80%A2+RAG+%E2%80%A2+Fine-tuning+%E2%80%A2+MLOps;Next.js+%E2%80%A2+Node.js+%E2%80%A2+Python+%E2%80%A2+Kotlin;Always+learning%2C+one+bug+at+a+time;Currently%3A+back+to+native+Android+%F0%9F%93%B1" alt="Typing intro" />
 </a>
 
 <br/>
@@ -23,9 +23,9 @@
 
 ## <img src="https://img.shields.io/badge/01-A7E000?style=flat-square&labelColor=A7E000" height="22"/> &nbsp;whoami
 
-> **Programmer? nah bro, just larping.** — but the larp ships to production.
+> *Programmer? nah bro, just larping.* 🙃
 
-I'm **Maulana**, a software engineer from **Lombok, Indonesia** 🏝️. I build web apps, work with AI, and automate the tasks that keep getting in the way, at a public health center, in our family store, and anywhere else a small tool can save someone an afternoon.
+I'm **Maulana**, a software engineer from **Lombok, Indonesia** 🏝️. I build web apps, work with AI, and try to automate small, repetitive tasks, mostly at the public health center where I work and at our family store. Still learning a lot along the way.
 
 ```kotlin
 class Maoelan {
@@ -35,7 +35,7 @@ class Maoelan {
 
     val dayJob = mapOf(
         "Puskesmas Suranadi" to "Health Information Systems, Data & IT",
-        "Dicoding Indonesia" to "External Code Reviewer · 4,000+ submissions",
+        "Dicoding Indonesia" to "External Code Reviewer",
         "Family Store"       to "Retail ops + built our own POS"
     )
 
@@ -61,7 +61,7 @@ class Maoelan {
 
 <br/>
 
-## <img src="https://img.shields.io/badge/02-A7E000?style=flat-square&labelColor=A7E000" height="22"/> &nbsp;What I can do
+## <img src="https://img.shields.io/badge/02-A7E000?style=flat-square&labelColor=A7E000" height="22"/> &nbsp;What I work on
 
 <table>
   <tr>
@@ -99,6 +99,8 @@ class Maoelan {
 <br/>
 
 ## <img src="https://img.shields.io/badge/03-A7E000?style=flat-square&labelColor=A7E000" height="22"/> &nbsp;Tech stack
+
+<sub>Tools I've used in projects, courses, or at work. Comfortable with some, still learning many.</sub>
 
 <details open>
 <summary><b>💬 Languages</b></summary>
@@ -231,7 +233,7 @@ class Maoelan {
 
 <br/>
 
-## <img src="https://img.shields.io/badge/04-A7E000?style=flat-square&labelColor=A7E000" height="22"/> &nbsp;Featured projects
+## <img src="https://img.shields.io/badge/04-A7E000?style=flat-square&labelColor=A7E000" height="22"/> &nbsp;Some projects
 
 <table>
   <tr>
@@ -255,7 +257,7 @@ class Maoelan {
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Maoelan/stable-diffusion-pipeline">🎨 stable-diffusion-pipeline</a></h3>
-      Complete Stable Diffusion toolkit: text-to-image, inpainting, outpainting and more with <b>Diffusers</b>.
+      Experimenting with Stable Diffusion: text-to-image, inpainting, outpainting and more with <b>Diffusers</b>.
       <br/><br/>
       <img src="https://img.shields.io/badge/Diffusers-090A13?style=flat-square&logo=huggingface&logoColor=A7E000"/>
       <img src="https://img.shields.io/badge/PyTorch-090A13?style=flat-square&logo=pytorch&logoColor=A7E000"/>
@@ -289,7 +291,7 @@ class Maoelan {
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Maoelan/human-stress-prediction">🧪 human-stress-prediction</a> · <a href="https://github.com/Maoelan/diabetes-classification">diabetes</a></h3>
-      Production-style <b>TFX</b> pipelines using every component, from ExampleGen to Pusher.
+      <b>TFX</b> pipelines built while learning MLOps, covering components from ExampleGen to Pusher.
       <br/><br/>
       <img src="https://img.shields.io/badge/TFX-090A13?style=flat-square&logo=tensorflow&logoColor=A7E000"/>
       <img src="https://img.shields.io/badge/TensorFlow-090A13?style=flat-square&logo=tensorflow&logoColor=A7E000"/>
@@ -347,7 +349,7 @@ class Maoelan {
 | When | Where | Role |
 |---|---|---|
 | **2026 → now** | 🏥 Puskesmas Suranadi | Health Information System &amp; Data Admin · IT Staff |
-| **2024 → now** | 🧑‍💻 Dicoding Indonesia | External Academy Code Reviewer · 4,000+ backend, ML &amp; GenAI submissions |
+| **2024 → now** | 🧑‍💻 Dicoding Indonesia | External Academy Code Reviewer · backend, ML &amp; GenAI classes |
 | **2024 → now** | 🏪 Family Business | Retail entrepreneur, built Tokoku POS |
 | 2026 | ☁️ Google Cloud Arcade Facilitator Program | Facilitator |
 | 2026 | 🪟 Microsoft Elevate Training Center | Facilitator · GenAI &amp; ML Systems |
@@ -365,7 +367,7 @@ class Maoelan {
 ```diff
 + 📱  Learning native Android with Kotlin & Jetpack Compose
 + 🎯  Goal: ship my own app on Google Play
-+ 🤖  Building small automations that save health center staff real hours
++ 🤖  Making small tools to help with daily work at the health center
 + 🧑‍🏫  Reviewing backend, ML & GenAI code at Dicoding
 - 🍎  iOS / Swift, next on the list
 - 🌀  Flutter / React Native, someday
